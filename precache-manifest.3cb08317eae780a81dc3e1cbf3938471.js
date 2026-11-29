@@ -1,10 +1,10 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "220549064c97982aaa488a8cd99e43bf",
+    "revision": "c9953509f2fa1485ea4dc7f81d39deea",
     "url": "/BDD-Challenge_client/index.html"
   },
   {
-    "revision": "8059a75bc4933badbd2e",
+    "revision": "b9a15924fb4f7c283052",
     "url": "/BDD-Challenge_client/static/css/main.2934dbcf.chunk.css"
   },
   {
@@ -16,8 +16,8 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/BDD-Challenge_client/static/js/2.ef81e166.chunk.js.LICENSE.txt"
   },
   {
-    "revision": "8059a75bc4933badbd2e",
-    "url": "/BDD-Challenge_client/static/js/main.4c09b7d7.chunk.js"
+    "revision": "b9a15924fb4f7c283052",
+    "url": "/BDD-Challenge_client/static/js/main.dddd16ef.chunk.js"
   },
   {
     "revision": "d50b761f378c164b5231",
