@@ -14,7 +14,7 @@
 importScripts("https://storage.googleapis.com/workbox-cdn/releases/4.3.1/workbox-sw.js");
 
 importScripts(
-  "/BDD-Challenge_client/precache-manifest.3cb08317eae780a81dc3e1cbf3938471.js"
+  "/BDD-Challenge_client/precache-manifest.fa2a096152edeb67922cf371194d0e05.js"
 );
 
 self.addEventListener('message', (event) => {
