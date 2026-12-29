@@ -3,10 +3,10 @@ import { Link } from 'react-router-dom';
 
 function Navigation() {
     return (
-        <ul>
-            <li><button><Link to='/home'>Home</Link></button></li>
-            <li><button><Link to='/series'>Les Séries</Link></button></li>
-            <li><button><Link to='/films'>Les Films</Link></button></li>
+        <ul className='navigation-ul'>
+            <li className='navigation-ul_li'><button className='navigation-button'><Link to='/home'>Home</Link></button></li>
+            <li className='navigation-ul_li'><button className='navigation-button'><Link to='/series'>Séries</Link></button></li>
+            <li className='navigation-ul_li'><button className='navigation-button'><Link to='/films'>Films</Link></button></li>
         </ul>
     )
 }
