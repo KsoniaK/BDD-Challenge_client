@@ -16,3 +16,8 @@ Initiation à la création d'une base de données (MySQL via phpMyAdmin)
 ## GitHub Pages
 
 https://ksoniak.github.io/BDD-Challenge_client/
+
+# Start
+
+Front : npm start
+Back : npm start
