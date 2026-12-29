@@ -1,22 +1,22 @@
 {
   "files": {
-    "main.css": "/BDD-Challenge_client/static/css/main.2934dbcf.chunk.css",
-    "main.js": "/BDD-Challenge_client/static/js/main.dddd16ef.chunk.js",
-    "main.js.map": "/BDD-Challenge_client/static/js/main.dddd16ef.chunk.js.map",
+    "main.css": "/BDD-Challenge_client/static/css/main.7e8e34fc.chunk.css",
+    "main.js": "/BDD-Challenge_client/static/js/main.bbe59a27.chunk.js",
+    "main.js.map": "/BDD-Challenge_client/static/js/main.bbe59a27.chunk.js.map",
     "runtime-main.js": "/BDD-Challenge_client/static/js/runtime-main.f1398ca6.js",
     "runtime-main.js.map": "/BDD-Challenge_client/static/js/runtime-main.f1398ca6.js.map",
     "static/js/2.ef81e166.chunk.js": "/BDD-Challenge_client/static/js/2.ef81e166.chunk.js",
     "static/js/2.ef81e166.chunk.js.map": "/BDD-Challenge_client/static/js/2.ef81e166.chunk.js.map",
     "index.html": "/BDD-Challenge_client/index.html",
-    "precache-manifest.fa2a096152edeb67922cf371194d0e05.js": "/BDD-Challenge_client/precache-manifest.fa2a096152edeb67922cf371194d0e05.js",
+    "precache-manifest.591653f87a433b20bef22082ecf0a31f.js": "/BDD-Challenge_client/precache-manifest.591653f87a433b20bef22082ecf0a31f.js",
     "service-worker.js": "/BDD-Challenge_client/service-worker.js",
-    "static/css/main.2934dbcf.chunk.css.map": "/BDD-Challenge_client/static/css/main.2934dbcf.chunk.css.map",
+    "static/css/main.7e8e34fc.chunk.css.map": "/BDD-Challenge_client/static/css/main.7e8e34fc.chunk.css.map",
     "static/js/2.ef81e166.chunk.js.LICENSE.txt": "/BDD-Challenge_client/static/js/2.ef81e166.chunk.js.LICENSE.txt"
   },
   "entrypoints": [
     "static/js/runtime-main.f1398ca6.js",
     "static/js/2.ef81e166.chunk.js",
-    "static/css/main.2934dbcf.chunk.css",
-    "static/js/main.dddd16ef.chunk.js"
+    "static/css/main.7e8e34fc.chunk.css",
+    "static/js/main.bbe59a27.chunk.js"
   ]
 }
